@@ -1,4 +1,4 @@
-Welcome to the Power-Monitor wiki! Here you will find some basic information on how to use the UPM mod. If you are a mod or modpack developer, see the developers page.
+Welcome to the Power-Monitor wiki! Here you will find some basic information on how to use the UPM mod. If you are a mod or modpack developer, see the [page for developers](https://github.com/superckl/Power-Monitor/wiki/Info-for-Developers).
 
 UPM adds one block, the Universal Power Monitor. It allows you to monitor the energy storage and net gain of any connected blocks that can store and/or transfer energy. In creative mode, you can find it in the redstone tab, or in survival, craft it! The default recipe is
 ![](https://i.imgur.com/WSsBpZs.png)
